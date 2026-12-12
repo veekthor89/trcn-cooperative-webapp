@@ -112,17 +112,12 @@ export default function AdminSpecialContributions() {
       const { data: { user } } = await supabase.auth.getUser();
       if (!user) throw new Error("Not authenticated");
 
-      // Calculate maturity date (November of contribution year)
-      const maturityDate = new Date(selectedContribution.contribution_year, 10, 30);
-
       const { error } = await supabase
         .from("special_contributions")
         .update({
           application_status: "approved",
           approved_by: user.id,
-          approved_date: new Date().toISOString(),
-          maturity_date: maturityDate.toISOString(),
-          balance: selectedContribution.total_expected
+          approved_date: new Date().toISOString()
         })
         .eq("id", selectedContribution.id);
 
