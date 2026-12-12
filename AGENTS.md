@@ -1,0 +1,1 @@
+Keep database schema changes in Lovable Database migrations so applied backend changes remain versioned alongside the app.
