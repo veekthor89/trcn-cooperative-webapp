@@ -10,7 +10,7 @@ export type Database = {
   // Allows to automatically instantiate createClient with right options
   // instead of createClient<Database, { PostgrestVersion: 'XX' }>(URL, KEY)
   __InternalSupabase: {
-    PostgrestVersion: "14.5"
+    PostgrestVersion: "13.0.5"
   }
   public: {
     Tables: {
@@ -24,6 +24,7 @@ export type Database = {
           updated_at: string | null
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           account_type: Database["public"]["Enums"]["account_type"]
           balance?: number
@@ -59,6 +60,7 @@ export type Database = {
           read_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           announcement_id: string
           id?: string
@@ -97,6 +99,7 @@ export type Database = {
           title: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           attachment_name?: string | null
           attachment_url?: string | null
@@ -147,6 +150,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           amount: number
           created_at?: string
@@ -202,6 +206,7 @@ export type Database = {
           status: string
           template_name: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           error_message?: string | null
@@ -234,6 +239,7 @@ export type Database = {
           transactional_email_ttl_minutes: number
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           auth_email_ttl_minutes?: number
           batch_size?: number
@@ -262,6 +268,7 @@ export type Database = {
           token: string
           used_at: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email: string
@@ -319,6 +326,7 @@ export type Database = {
           terms_accepted: boolean | null
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           account_name?: string | null
           account_number?: string | null
@@ -429,6 +437,7 @@ export type Database = {
           performer_role: string
           previous_status: string | null
         }
+        ComputedFields: never
         Insert: {
           action: string
           comments?: string | null
@@ -482,6 +491,7 @@ export type Database = {
           response_reason: string | null
           status: string
         }
+        ComputedFields: never
         Insert: {
           applicant_member_id: string
           applicant_name: string
@@ -543,6 +553,7 @@ export type Database = {
           updated_at: string | null
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string | null
           id?: string
@@ -590,6 +601,7 @@ export type Database = {
           type: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string | null
           id?: string
@@ -651,6 +663,7 @@ export type Database = {
           updated_at: string | null
           years_of_service: number | null
         }
+        ComputedFields: never
         Insert: {
           account_name?: string | null
           account_number?: string | null
@@ -734,6 +747,7 @@ export type Database = {
           verified_by: string | null
           verified_date: string | null
         }
+        ComputedFields: never
         Insert: {
           amount: number
           created_at?: string | null
@@ -794,6 +808,7 @@ export type Database = {
           updated_at: string | null
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           application_number: string
           approved_by?: string | null
@@ -859,6 +874,7 @@ export type Database = {
           transaction_type: Database["public"]["Enums"]["share_transaction_type"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           amount: number
           created_at?: string | null
@@ -904,6 +920,7 @@ export type Database = {
           updated_at: string | null
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string | null
           current_value?: number
@@ -938,6 +955,7 @@ export type Database = {
           reference_number: string | null
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           amount: number
           contribution_id: string
@@ -1000,6 +1018,7 @@ export type Database = {
           withdrawal_amount: number | null
           withdrawal_date: string | null
         }
+        ComputedFields: never
         Insert: {
           account_name: string
           account_number: string
@@ -1007,14 +1026,14 @@ export type Database = {
           application_status?: Database["public"]["Enums"]["contribution_status"]
           approved_by?: string | null
           approved_date?: string | null
-          balance?: number | null
+          balance?: never
           bank_name: string
           contribution_year: number
           created_at?: string | null
           department?: string | null
           duration_months?: number
           id?: string
-          maturity_date?: string | null
+          maturity_date?: never
           member_number?: string | null
           monthly_amount: number
           purpose_category?:
@@ -1023,7 +1042,7 @@ export type Database = {
           purpose_description?: string | null
           state_of_assignment?: string | null
           total_contributed?: number | null
-          total_expected?: number | null
+          total_expected?: never
           updated_at?: string | null
           user_id: string
           withdrawal_amount?: number | null
@@ -1036,14 +1055,14 @@ export type Database = {
           application_status?: Database["public"]["Enums"]["contribution_status"]
           approved_by?: string | null
           approved_date?: string | null
-          balance?: number | null
+          balance?: never
           bank_name?: string
           contribution_year?: number
           created_at?: string | null
           department?: string | null
           duration_months?: number
           id?: string
-          maturity_date?: string | null
+          maturity_date?: never
           member_number?: string | null
           monthly_amount?: number
           purpose_category?:
@@ -1052,7 +1071,7 @@ export type Database = {
           purpose_description?: string | null
           state_of_assignment?: string | null
           total_contributed?: number | null
-          total_expected?: number | null
+          total_expected?: never
           updated_at?: string | null
           user_id?: string
           withdrawal_amount?: number | null
@@ -1068,6 +1087,7 @@ export type Database = {
           metadata: Json | null
           reason: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email: string
@@ -1096,6 +1116,7 @@ export type Database = {
           type: Database["public"]["Enums"]["transaction_type"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           account_id?: string | null
           amount: number
@@ -1142,6 +1163,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           assigned_at?: string | null
           id?: string
@@ -1173,12 +1195,18 @@ export type Database = {
         Args: { message_id: number; queue_name: string }
         Returns: boolean
       }
-      email_queue_dispatch: { Args: never; Returns: undefined }
+      email_queue_dispatch: {
+        Args: Record<PropertyKey, never>
+        Returns: undefined
+      }
       enqueue_email: {
         Args: { payload: Json; queue_name: string }
         Returns: number
       }
-      generate_share_application_number: { Args: never; Returns: string }
+      generate_share_application_number: {
+        Args: Record<PropertyKey, never>
+        Returns: string
+      }
       has_any_exco_role: { Args: { _user_id: string }; Returns: boolean }
       has_role: {
         Args: {
