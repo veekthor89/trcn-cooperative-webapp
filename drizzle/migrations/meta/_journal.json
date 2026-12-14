@@ -8,6 +8,20 @@
       "when": 1797095139791,
       "tag": "0000_scope_private_storage_reads",
       "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1797234653164,
+      "tag": "0001_separate_profile_photo_and_payment_proof_reads",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1797234694743,
+      "tag": "0002_bind_share_proof_reads_to_uploader",
+      "breakpoints": true
     }
   ]
 }
